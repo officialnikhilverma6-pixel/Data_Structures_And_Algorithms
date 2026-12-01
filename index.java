@@ -7,5 +7,7 @@ public class index {
             }
             System.out.println();
         }
+
+        System.out.println("Data Structure And Algorithms!!");
     }
 }
